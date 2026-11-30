@@ -1,4 +1,4 @@
-FROM ghcr.io/renovatebot/renovate:45.5.1@sha256:9af337e9d7e1ff160a3b53f1703b6f16e9e04781f746491760d125b67b9a05d4
+FROM ghcr.io/renovatebot/renovate:45.6.0@sha256:7ade80da764bf37c73da80bed54df334f90b071356e66a374dcf482a1d8dbfdc
 
 COPY ./apps/renovate/entrypoint.sh /entrypoint.sh
 COPY ./apps/renovate/config.js.default /usr/src/app/config.js
