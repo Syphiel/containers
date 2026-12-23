@@ -1,4 +1,4 @@
-FROM ghcr.io/postfinance/topf:v0.6.2@sha256:745b33c5f900df7cd9885557a037fcc5471b167b1fc20046385639112e3e6deb AS topf
+FROM ghcr.io/postfinance/topf:v0.7.0@sha256:3aa1cee1d4ab86f648d6e9ecd4497d83d746e116d0ca9757488ead3993617502 AS topf
 
 FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
